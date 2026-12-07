@@ -13,7 +13,9 @@ Methodologically, the project combines computational analysis of bilingual textu
 
 The project is funded by Vetenskapsrådet (2024-02209).
 
-For further information, please contact the project PI: Matti La Mela, Department of ALM, Uppsala University: [UU webpage](https://www.uu.se/en/contact-and-organisation/staff?query=N20-65), email: matti.lamela (at) abm.uu.se 
+For further information, please contact the project PI: Matti La Mela, Department of ALM, Uppsala University: [UU webpage](https://www.uu.se/en/contact-and-organisation/staff?query=N20-65), email: matti.lamela (at) abm.uu.se
+
+Project team: [Matti La Mela](https://www.uu.se/en/contact-and-organisation/staff?query=N20-65) (PI; Dept of ALM, UU), [Frieda Schmidt](https://www.uu.se/en/contact-and-organisation/staff?query=N26-1723) (Postdoctoral researcher; Dept of ALM, UU), Robert Borges (SWERIK collaboration; Dept of Statistics, UU), Måns Magnusson (SWERIK collaboration; Dept of Statistics, UU).
 
 ## Project presentations:
 
